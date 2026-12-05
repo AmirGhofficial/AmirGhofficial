@@ -48,3 +48,25 @@ STATUS     : Building. Learning. Improving.
   <br/>
   <sub>Beyond Development. Beyond Gaming. Beyond Madness.</sub>
 </p>
+---
+
+<h2 align="center">🟢 LIVE SYSTEM STATUS</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-39FF88?style=for-the-badge&labelColor=0B120F" />
+  <img src="https://img.shields.io/badge/CORE-DEV--MADNESS-39FF88?style=for-the-badge&labelColor=0B120F" />
+  <img src="https://img.shields.io/badge/TIMEZONE-UTC-39FF88?style=for-the-badge&labelColor=0B120F" />
+</p>
+
+<p align="center">
+  <b>DEVELOPMENT ENVIRONMENT</b><br/>
+  C++ · Python · GitHub · VS Code
+</p>
+
+<p align="center">
+  <b>MISSION:</b> Building. Learning. Developing.
+</p>
+
+<p align="center">
+  <i>Beyond Development. Beyond Gaming. Beyond Madness.</i>
+</p>
